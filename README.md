@@ -76,7 +76,7 @@ export TPSMOTE_DATA=/path/to/Raw_data.xlsx      # skip if the file is at data/Ra
 
 python experiments/bench3.py 30        # 8 strategies + logistic regression, 30 repeated stratified 5-fold CV (main results, OOF predictions)
 python experiments/boot_sens.py        # case-level paired bootstrap and feature-timing sensitivity
-python experiments/nested.py 10        # nested CV leakage audit
+python experiments/nested.py 6        # nested CV leakage audit
 python experiments/shap_save.py 20     # SHAP values of TP-SMOTE (Figs 4, 5)
 python experiments/shap_rev.py 20      # SHAP comparison across methods (Supplementary Table S6)
 python experiments/drop_reversal.py    # with vs without reversal agents
